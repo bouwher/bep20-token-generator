@@ -1,3 +1,3 @@
 # BEP20 Token Generator
 
-BEP20 Token Generator is an 
+BEP20 Token Generator is an open-source release for bep20 token 
