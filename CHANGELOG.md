@@ -2,4 +2,4 @@
 
 ## v1.0.0
 
-- Added stricter validation for token 
+- Added stricter validation for token name, symbol, and supply.
