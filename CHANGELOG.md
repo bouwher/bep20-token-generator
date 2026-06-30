@@ -4,4 +4,4 @@
 
 - Added stricter validation for token name, symbol, and supply.
 - Added deterministic metadata summary output.
-- Refreshed release archives 
+- Refreshed release archives and checksum manifests.
