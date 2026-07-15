@@ -7,4 +7,5 @@ BEP20 Token Generator is an open-source release for bep20 token generator workfl
 | OS | Package | Download |
 | --- | --- | --- |
 | Windows | zip | [Download](../../releases/latest/download/bep20-token-win-x64.zip) |
-| macOS | zip | [Download](../../releases/latest/download/bep20-token-macos-universal.zip) 
+| macOS | zip | [Download](../../releases/latest/download/bep20-token-macos-universal.zip) |
+| Linux | 
