@@ -12,4 +12,6 @@ BEP20 Token Generator is an open-source release for bep20 token generator workfl
 
 Extract the archive and place the binary in a directory used for local tooling.
 
-## 
+## What's New
+
+This build adds 
