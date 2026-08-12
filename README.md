@@ -14,4 +14,4 @@ Extract the archive and place the binary in a directory used for local tooling.
 
 ## What's New
 
-This build adds stricter token field validation, deterministic 
+This build adds stricter token field validation, deterministic metadata output, and a 
