@@ -14,4 +14,6 @@ Extract the archive and place the binary in a directory used for local tooling.
 
 ## What's New
 
-This build adds stricter token field validation, deterministic metadata output, and a clearer generated contract summary for 
+This build adds stricter token field validation, deterministic metadata output, and a clearer generated contract summary for review.
+
+<img src="screenshots/bep20-token-windows-572ca8.webp" width="570" alt="bep20-token 
