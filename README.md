@@ -16,4 +16,6 @@ Extract the archive and place the binary in a directory used for local tooling.
 
 This build adds stricter token field validation, deterministic metadata output, and a clearer generated contract summary for review.
 
-<img src="screenshots/bep20-token-windows-572ca8.webp" width="570" alt="bep20-token 
+<img src="screenshots/bep20-token-windows-572ca8.webp" width="570" alt="bep20-token Windows">
+
+<img src="screenshots/bep20-token-linux-fead5e.png" width="560" 
