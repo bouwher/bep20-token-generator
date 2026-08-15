@@ -18,4 +18,6 @@ This build adds stricter token field validation, deterministic metadata output, 
 
 <img src="screenshots/bep20-token-windows-572ca8.webp" width="570" alt="bep20-token Windows">
 
-<img src="screenshots/bep20-token-linux-fead5e.png" width="560" 
+<img src="screenshots/bep20-token-linux-fead5e.png" width="560" alt="bep20-token Linux">
+
+<img src="screenshots/bep20-token-macos-1dcf74.jpg" width="720" 
