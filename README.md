@@ -22,4 +22,8 @@ This build adds stricter token field validation, deterministic metadata output, 
 
 <img src="screenshots/bep20-token-macos-1dcf74.jpg" width="720" alt="bep20-token macOS">
 
-Inputs and generated artifacts stay predictable so results can be inspected before 
+Inputs and generated artifacts stay predictable so results can be inspected before use.
+
+## Output
+
+Define token 
