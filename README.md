@@ -26,4 +26,4 @@ Inputs and generated artifacts stay predictable so results can be inspected befo
 
 ## Output
 
-Define token 
+Define token name, symbol, supply, and decimals, 
