@@ -28,4 +28,5 @@ Inputs and generated artifacts stay predictable so results can be inspected befo
 
 Define token name, symbol, supply, and decimals, then generate the token specification and metadata report for inspection.
 
-The generator prints the token fields, validation checks, and generated specification in a 
+The generator prints the token fields, validation checks, and generated specification in a compact summary or JSON file.
+
