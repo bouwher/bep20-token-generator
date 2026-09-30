@@ -30,3 +30,6 @@ Define token name, symbol, supply, and decimals, then generate the token specifi
 
 The generator prints the token fields, validation checks, and generated specification in a compact summary or JSON file.
 
+![bep20-token verification output](screenshots/bep20-token-view1-c3a426.webp)
+
+JSON output 
