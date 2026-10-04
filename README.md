@@ -32,4 +32,4 @@ The generator prints the token fields, validation checks, and generated specific
 
 ![bep20-token verification output](screenshots/bep20-token-view1-c3a426.webp)
 
-JSON output 
+JSON output is stable across runs and 
