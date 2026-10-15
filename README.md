@@ -34,4 +34,6 @@ The generator prints the token fields, validation checks, and generated specific
 
 JSON output is stable across runs and suits downstream scripts or spreadsheets. Validation messages point to the exact field or payload that needs attention.
 
-## 
+## Changelog
+
+Release notes and checksum 
