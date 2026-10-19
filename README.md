@@ -36,4 +36,6 @@ JSON output is stable across runs and suits downstream scripts or spreadsheets. 
 
 ## Changelog
 
-Release notes and checksum details live in [CHANGELOG.md](CHANGELOG.md) and 
+Release notes and checksum details live in [CHANGELOG.md](CHANGELOG.md) and [CHECKSUMS.md](CHECKSUMS.md).
+
+- Added stricter validation 
