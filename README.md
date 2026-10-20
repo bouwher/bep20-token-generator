@@ -38,4 +38,5 @@ JSON output is stable across runs and suits downstream scripts or spreadsheets. 
 
 Release notes and checksum details live in [CHANGELOG.md](CHANGELOG.md) and [CHECKSUMS.md](CHECKSUMS.md).
 
-- Added stricter validation for token name, symbol, 
+- Added stricter validation for token name, symbol, and supply.
+- Added deterministic 
