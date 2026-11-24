@@ -40,4 +40,4 @@ Release notes and checksum details live in [CHANGELOG.md](CHANGELOG.md) and [CHE
 
 - Added stricter validation for token name, symbol, and supply.
 - Added deterministic metadata summary output.
-- Refreshed 
+- Refreshed release archives and checksum 
