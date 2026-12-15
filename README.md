@@ -43,3 +43,6 @@ Release notes and checksum details live in [CHANGELOG.md](CHANGELOG.md) and [CHE
 - Refreshed release archives and checksum manifests.
 - Keep configuration and input files together so each run is easy to repeat.
 
+## License
+
+Released under 
